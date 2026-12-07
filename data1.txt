@@ -1,0 +1,5 @@
+John    Doe      10
+Sue     Davis    12
+Aaron   Chandler 14
+Mary    Evans    10
+Susan   Micheals  8

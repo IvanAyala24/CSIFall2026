@@ -1,0 +1,10 @@
+Student:              John Doe
+Tuition Owed:  $   2500.00
+Student:               Sue Davis
+Tuition Owed:  $   3000.00
+Student:             Aaron Chandler
+Tuition Owed:  $   3500.00
+Student:              Mary Evans
+Tuition Owed:  $   2500.00
+Student:             Susan Micheals
+Tuition Owed:  $   2000.00
